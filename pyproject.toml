@@ -1,0 +1,27 @@
+[project]
+name = "deep-work-ics"
+version = "0.1.0"
+description = "Generate an ICS calendar file for deep work sessions based on a configuration file"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "icalendar>=7.0.3",
+    "icalevents>=0.3.1",
+    "pydantic>=2.12.5",
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+deep-work-ics = "deep_work_ics:main"
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
+
+[build-system]
+requires = ["uv_build>=0.10.8,<0.11.0"]
+build-backend = "uv_build"
