@@ -13,3 +13,5 @@ conf/*.toml
 out/*.ics
 in/*.ics
 *.sqlite
+.pre-commit-config.yaml
+.direnv
